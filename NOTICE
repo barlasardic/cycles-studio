@@ -1,0 +1,23 @@
+Cycles Studio contributors, 2026. Original Studio code and documentation
+are offered under GPL-2.0-or-later, without warranty. See LICENSE.
+This unofficial project is independent of Elektron. Product names belong
+to their respective owners. No Elektron firmware or asset rights are granted.
+
+Downloaded separately for local builds
+* digiemu by elekloader and contributors, GPL-2.0-or-later
+  https://github.com/elekloader/digiemu
+  digiemu acknowledges digikit by Em D - https://github.com/ElekLabs/digikit
+  and identifies ancestor a5643ba. It credits mischa85/elektron-firmware-tool
+  and lalzart/digitakt-ii-firmware-research-public for MIT-licensed research.
+* Unicorn Engine and QEMU contributors, GPLv2 and component-specific terms
+  https://github.com/unicorn-engine/unicorn
+  digiemu's patches modify the bundled QEMU/Unicorn sources.
+* CPython, uv, Capstone and pypcode retain their own licenses.
+  python-rtmidi distribution metadata is used only by upstream packaging tests.
+
+This source tree ships no third-party runtime. Before distributing any
+combined binary, audit the exact versions and provenance, include all required
+license texts and attribution, identify changes and supply corresponding
+source including patches, build and installation scripts under the applicable
+terms. Preserve notices for separately licensed components. Current digikit
+is not imported. Do not conflate its current AGPL terms with digiemu's grant.

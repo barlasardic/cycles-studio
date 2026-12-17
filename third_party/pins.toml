@@ -1,0 +1,14 @@
+python = "3.12.14"
+uv = "0.12.10"
+
+[digiemu]
+repo = "elekloader/digiemu"
+tag = "v0.4.1"
+commit = "f57c2f237e84b8ff91bc3adb2a2931bccf9928e9"
+sha256 = "696f24b21bf9bd6862fb613e208ed0ceacebda371fd622e04a0c4f7e95a45395"
+
+[unicorn]
+repo = "unicorn-engine/unicorn"
+tag = "2.1.4"
+commit = "8028ec436f2d9376525352dd38ed9ed6b9f6be10"
+sha256 = "787a4b46ad5df58f1eec11343c55b163779df32dbe9e7d9d0f99967f34a1ff79"
